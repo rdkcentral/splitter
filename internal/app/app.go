@@ -5,11 +5,11 @@ package app
 
 import (
 	"context"
+	"github.com/rdkcentral/splitter/internal/bucket"
+	"github.com/rdkcentral/splitter/internal/consumer"
+	"github.com/rdkcentral/splitter/internal/publisher"
 	"log/slog"
 	"time"
-	"xmidt-org/splitter/internal/bucket"
-	"xmidt-org/splitter/internal/consumer"
-	"xmidt-org/splitter/internal/publisher"
 
 	"github.com/goschtalt/goschtalt"
 	"go.uber.org/fx"

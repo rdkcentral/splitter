@@ -5,11 +5,11 @@ package consumer
 
 import (
 	"errors"
-	"xmidt-org/splitter/internal/bucket"
-	"xmidt-org/splitter/internal/log"
-	"xmidt-org/splitter/internal/metrics"
-	"xmidt-org/splitter/internal/observe"
-	"xmidt-org/splitter/internal/publisher"
+	"github.com/rdkcentral/splitter/internal/bucket"
+	"github.com/rdkcentral/splitter/internal/log"
+	"github.com/rdkcentral/splitter/internal/metrics"
+	"github.com/rdkcentral/splitter/internal/observe"
+	"github.com/rdkcentral/splitter/internal/publisher"
 )
 
 type Handlerption interface {

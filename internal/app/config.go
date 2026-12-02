@@ -8,10 +8,10 @@ import (
 	"fmt"
 	"os"
 
-	"xmidt-org/splitter/internal/bucket"
-	"xmidt-org/splitter/internal/configuration"
-	"xmidt-org/splitter/internal/consumer"
-	"xmidt-org/splitter/internal/publisher"
+	"github.com/rdkcentral/splitter/internal/bucket"
+	"github.com/rdkcentral/splitter/internal/configuration"
+	"github.com/rdkcentral/splitter/internal/consumer"
+	"github.com/rdkcentral/splitter/internal/publisher"
 
 	"github.com/goschtalt/goschtalt"
 	_ "github.com/goschtalt/goschtalt/pkg/typical"

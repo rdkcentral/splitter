@@ -1,4 +1,4 @@
-module xmidt-org/splitter
+module github.com/rdkcentral/splitter
 
 go 1.26.5
 

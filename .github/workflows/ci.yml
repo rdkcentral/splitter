@@ -19,19 +19,18 @@ on:
   workflow_dispatch:
 
 permissions:
-  pull-requests: read
   contents: write
+  actions: write
   packages: write
 
 jobs:
   ci:
     # yamllint disable-line
-    uses: xmidt-org/shared-go/.github/workflows/ci.yml@c03b475101dcee11e765f26a2522231a1e40999d # v4.13.25
+    uses: rdkcentral/shared-go/.github/workflows/ci.yml@50dfedc09d754fd63afa8a1962ac84205e8a9715 # v5.0.0
     with:
       release-type:         program
       release-main-package: ./cmd/splitter
       release-arch-amd64:   true
       release-arch-arm64:   true
       release-docker:       true
-      yaml-lint-skip:       false
     secrets: inherit

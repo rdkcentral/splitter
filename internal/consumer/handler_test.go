@@ -9,8 +9,8 @@ import (
 	"errors"
 	"testing"
 
-	"xmidt-org/splitter/internal/log"
-	"xmidt-org/splitter/internal/observe"
+	"github.com/rdkcentral/splitter/internal/log"
+	"github.com/rdkcentral/splitter/internal/observe"
 
 	"github.com/stretchr/testify/assert"
 	"github.com/stretchr/testify/mock"

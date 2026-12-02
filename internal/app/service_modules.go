@@ -5,8 +5,8 @@ package app
 
 import (
 	"fmt"
+	"github.com/rdkcentral/splitter/internal/metrics"
 	"log/slog"
-	"xmidt-org/splitter/internal/metrics"
 
 	"go.uber.org/fx"
 
