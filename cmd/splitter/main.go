@@ -7,7 +7,7 @@ import (
 	"fmt"
 	"os"
 
-	"xmidt-org/splitter/internal/app"
+	"github.com/rdkcentral/splitter/internal/app"
 )
 
 func main() {

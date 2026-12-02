@@ -12,8 +12,8 @@ import (
 	"testing"
 	"time"
 
-	"xmidt-org/splitter/internal/log"
-	"xmidt-org/splitter/internal/metrics"
+	"github.com/rdkcentral/splitter/internal/log"
+	"github.com/rdkcentral/splitter/internal/metrics"
 
 	kit "github.com/go-kit/kit/metrics"
 	"github.com/prometheus/client_golang/prometheus"

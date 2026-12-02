@@ -4,7 +4,7 @@
 package metrics
 
 import (
-	"xmidt-org/splitter/internal/observe"
+	"github.com/rdkcentral/splitter/internal/observe"
 
 	kit "github.com/go-kit/kit/metrics"
 )
