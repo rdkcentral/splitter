@@ -7,10 +7,10 @@ import (
 	"net/http"
 
 	"github.com/go-chi/chi/v5"
-	"github.com/xmidt-org/arrange/arrangehttp"
-	"github.com/xmidt-org/arrange/arrangepprof"
-	"github.com/xmidt-org/httpaux"
-	"github.com/xmidt-org/touchstone/touchhttp"
+	"github.com/rdkcentral/arrange/arrangehttp"
+	"github.com/rdkcentral/arrange/arrangepprof"
+	"github.com/rdkcentral/httpaux"
+	"github.com/rdkcentral/touchstone/touchhttp"
 	"go.uber.org/fx"
 )
 

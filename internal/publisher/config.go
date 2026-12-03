@@ -9,7 +9,7 @@ import (
 	"time"
 
 	"github.com/prometheus/client_golang/prometheus"
-	"github.com/xmidt-org/wrpkafka"
+	"github.com/rdkcentral/wrpkafka"
 )
 
 // Config represents the YAML configuration for the WRP Kafka publisher.

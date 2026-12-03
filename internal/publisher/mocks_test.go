@@ -6,9 +6,9 @@ package publisher
 import (
 	"context"
 
+	"github.com/rdkcentral/wrpkafka"
 	"github.com/stretchr/testify/mock"
 	"github.com/xmidt-org/wrp-go/v5"
-	"github.com/xmidt-org/wrpkafka"
 )
 
 // mockProducer is a producer that records registered listeners so tests can

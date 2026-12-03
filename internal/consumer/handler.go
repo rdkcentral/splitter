@@ -14,9 +14,9 @@ import (
 	"github.com/rdkcentral/splitter/internal/observe"
 	"github.com/rdkcentral/splitter/internal/publisher"
 
+	"github.com/rdkcentral/wrpkafka"
 	"github.com/twmb/franz-go/pkg/kgo"
 	"github.com/xmidt-org/wrp-go/v5"
-	"github.com/xmidt-org/wrpkafka"
 )
 
 type Outcome int

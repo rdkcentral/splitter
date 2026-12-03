@@ -18,10 +18,10 @@ import (
 	_ "github.com/goschtalt/properties-decoder"
 	_ "github.com/goschtalt/yaml-decoder"
 	_ "github.com/goschtalt/yaml-encoder"
-	"github.com/xmidt-org/arrange/arrangehttp"
-	"github.com/xmidt-org/candlelight"
-	"github.com/xmidt-org/touchstone"
-	"github.com/xmidt-org/touchstone/touchhttp"
+	"github.com/rdkcentral/arrange/arrangehttp"
+	"github.com/rdkcentral/candlelight"
+	"github.com/rdkcentral/touchstone"
+	"github.com/rdkcentral/touchstone/touchhttp"
 	"gopkg.in/dealancer/validate.v2"
 )
 

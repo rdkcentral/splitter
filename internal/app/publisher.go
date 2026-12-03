@@ -12,7 +12,7 @@ import (
 	"github.com/rdkcentral/splitter/internal/publisher"
 
 	"github.com/prometheus/client_golang/prometheus"
-	"github.com/xmidt-org/touchstone"
+	"github.com/rdkcentral/touchstone"
 	"go.uber.org/fx"
 )
 

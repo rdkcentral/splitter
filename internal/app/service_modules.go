@@ -12,10 +12,10 @@ import (
 
 	"github.com/alecthomas/kong"
 	"github.com/goschtalt/goschtalt"
-	"github.com/xmidt-org/arrange/arrangehttp"
-	"github.com/xmidt-org/candlelight"
-	"github.com/xmidt-org/touchstone"
-	"github.com/xmidt-org/touchstone/touchhttp"
+	"github.com/rdkcentral/arrange/arrangehttp"
+	"github.com/rdkcentral/candlelight"
+	"github.com/rdkcentral/touchstone"
+	"github.com/rdkcentral/touchstone/touchhttp"
 )
 
 // ============================================================================

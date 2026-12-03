@@ -9,8 +9,8 @@ import (
 	"github.com/rdkcentral/splitter/internal/publisher"
 
 	"github.com/prometheus/client_golang/prometheus"
+	"github.com/rdkcentral/touchstone"
 	"github.com/stretchr/testify/assert"
-	"github.com/xmidt-org/touchstone"
 )
 
 func TestBuildPrometheusConfig(t *testing.T) {

@@ -15,11 +15,11 @@ import (
 	"os"
 	"time"
 
+	"github.com/rdkcentral/wrpkafka"
 	"github.com/twmb/franz-go/pkg/kgo"
 	"github.com/twmb/franz-go/pkg/sasl"
 	"github.com/twmb/franz-go/pkg/sasl/plain"
 	"github.com/twmb/franz-go/pkg/sasl/scram"
-	"github.com/xmidt-org/wrpkafka"
 )
 
 var (
