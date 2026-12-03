@@ -19,8 +19,8 @@ on:
   workflow_dispatch:
 
 permissions:
+  pull-requests: read
   contents: write
-  actions: write
   packages: write
 
 jobs:

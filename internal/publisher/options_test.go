@@ -12,9 +12,9 @@ import (
 	"testing"
 	"time"
 
+	"github.com/rdkcentral/wrpkafka"
 	"github.com/stretchr/testify/suite"
 	"github.com/twmb/franz-go/pkg/kgo"
-	"github.com/xmidt-org/wrpkafka"
 )
 
 // Test suite for Options (comprehensive option validation tests)

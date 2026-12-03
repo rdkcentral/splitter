@@ -12,11 +12,11 @@ import (
 	"github.com/rdkcentral/splitter/internal/log"
 	"github.com/rdkcentral/splitter/internal/metrics"
 
+	"github.com/rdkcentral/wrpkafka"
 	"github.com/stretchr/testify/mock"
 	"github.com/stretchr/testify/suite"
 	"github.com/twmb/franz-go/pkg/kerr"
 	"github.com/twmb/franz-go/pkg/kgo"
-	"github.com/xmidt-org/wrpkafka"
 )
 
 // Test constants shared across consumer tests

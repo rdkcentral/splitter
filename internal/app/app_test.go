@@ -25,12 +25,12 @@ import (
 	_ "github.com/goschtalt/yaml-decoder"
 	_ "github.com/goschtalt/yaml-encoder"
 	"github.com/prometheus/client_golang/prometheus"
+	"github.com/rdkcentral/touchstone"
+	"github.com/rdkcentral/wrp-go/v5"
+	"github.com/rdkcentral/wrpkafka"
 	"github.com/stretchr/testify/assert"
 	"github.com/stretchr/testify/mock"
 	"github.com/stretchr/testify/require"
-	"github.com/xmidt-org/touchstone"
-	"github.com/xmidt-org/wrp-go/v5"
-	"github.com/xmidt-org/wrpkafka"
 )
 
 // Test constants

@@ -11,8 +11,8 @@ import (
 	"testing"
 	"time"
 
+	"github.com/rdkcentral/wrp-go/v5"
 	"github.com/stretchr/testify/suite"
-	"github.com/xmidt-org/wrp-go/v5"
 	"go.uber.org/fx"
 )
 

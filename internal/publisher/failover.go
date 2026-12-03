@@ -16,11 +16,11 @@ import (
 	"github.com/rdkcentral/splitter/internal/metrics"
 	"github.com/rdkcentral/splitter/internal/observe"
 
+	"github.com/rdkcentral/wrp-go/v5"
+	"github.com/rdkcentral/wrpkafka"
 	"github.com/sony/gobreaker/v2"
 	"github.com/twmb/franz-go/pkg/kerr"
 	"github.com/twmb/franz-go/pkg/kgo"
-	"github.com/xmidt-org/wrp-go/v5"
-	"github.com/xmidt-org/wrpkafka"
 )
 
 // ErrNoRegionAvailable is returned when every region's circuit breaker is open.

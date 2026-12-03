@@ -17,10 +17,10 @@ import (
 	"github.com/rdkcentral/splitter/internal/metrics"
 	"github.com/rdkcentral/splitter/internal/observe"
 
+	"github.com/rdkcentral/wrpkafka"
 	"github.com/twmb/franz-go/pkg/kerr"
 	"github.com/twmb/franz-go/pkg/kgo"
 	"github.com/twmb/franz-go/pkg/kmsg"
-	"github.com/xmidt-org/wrpkafka"
 )
 
 var ErrPingingBroker = errors.New("error pinging kafka broker")
