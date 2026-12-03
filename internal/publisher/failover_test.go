@@ -18,12 +18,12 @@ import (
 	"github.com/rdkcentral/splitter/internal/metrics"
 	"github.com/rdkcentral/splitter/internal/observe"
 
+	"github.com/rdkcentral/wrp-go/v5"
 	"github.com/rdkcentral/wrpkafka"
 	"github.com/stretchr/testify/mock"
 	"github.com/stretchr/testify/suite"
 	"github.com/twmb/franz-go/pkg/kerr"
 	"github.com/twmb/franz-go/pkg/kgo"
-	"github.com/xmidt-org/wrp-go/v5"
 )
 
 const (

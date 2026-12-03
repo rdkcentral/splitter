@@ -15,8 +15,8 @@ import (
 	"github.com/rdkcentral/splitter/internal/observe"
 
 	"github.com/prometheus/client_golang/prometheus"
+	"github.com/rdkcentral/wrp-go/v5"
 	"github.com/rdkcentral/wrpkafka"
-	"github.com/xmidt-org/wrp-go/v5"
 )
 
 // Unused constant - kept for potential future use

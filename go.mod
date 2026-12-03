@@ -11,11 +11,12 @@ require (
 	github.com/goschtalt/yaml-decoder v0.0.1
 	github.com/goschtalt/yaml-encoder v0.0.4
 	github.com/prometheus/client_golang v1.25.0
-	github.com/rdkcentral/arrange v0.5.15
+	github.com/rdkcentral/arrange v0.5.16
 	github.com/rdkcentral/candlelight v0.4.4
-	github.com/rdkcentral/httpaux v0.4.8
-	github.com/rdkcentral/touchstone v0.1.10
-	github.com/rdkcentral/wrpkafka v0.1.38
+	github.com/rdkcentral/httpaux v0.4.9
+	github.com/rdkcentral/touchstone v0.1.11
+	github.com/rdkcentral/wrp-go/v5 v5.4.9
+	github.com/rdkcentral/wrpkafka v0.1.39
 	github.com/sony/gobreaker/v2 v2.4.0
 	github.com/stretchr/testify v1.12.1
 	github.com/testcontainers/testcontainers-go v0.45.0
@@ -23,7 +24,6 @@ require (
 	github.com/twmb/franz-go v1.22.3
 	github.com/twmb/franz-go/pkg/kmsg v1.15.2
 	github.com/twmb/franz-go/plugin/kprom v1.5.0
-	github.com/xmidt-org/wrp-go/v5 v5.4.7
 	go.uber.org/fx v1.24.0
 	gopkg.in/dealancer/validate.v2 v2.1.0
 	gopkg.in/natefinch/lumberjack.v2 v2.2.1
@@ -74,14 +74,14 @@ require (
 	github.com/prometheus/client_model v0.6.3 // indirect
 	github.com/prometheus/common v0.74.0 // indirect
 	github.com/prometheus/procfs v0.23.0 // indirect
+	github.com/rdkcentral/eventor v1.0.55 // indirect
 	github.com/shirou/gopsutil/v4 v4.26.6 // indirect
 	github.com/sirupsen/logrus v1.9.4 // indirect
 	github.com/stretchr/objx v0.5.3 // indirect
 	github.com/tinylib/msgp v1.6.5 // indirect
 	github.com/tklauser/go-sysconf v0.4.0 // indirect
 	github.com/tklauser/numcpus v0.12.0 // indirect
-	github.com/xmidt-org/eventor v1.0.52 // indirect
-	github.com/xmidt-org/httpaux v0.4.7 // indirect
+	github.com/xmidt-org/wrp-go/v5 v5.4.7 // indirect
 	github.com/xmidt-org/wrphttp v0.4.0 // indirect
 	github.com/yusufpapurcu/wmi v1.2.4 // indirect
 	go.opentelemetry.io/auto/sdk v1.2.1 // indirect

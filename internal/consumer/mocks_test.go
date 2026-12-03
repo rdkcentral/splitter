@@ -6,10 +6,10 @@ package consumer
 import (
 	"context"
 
+	"github.com/rdkcentral/wrp-go/v5"
 	"github.com/rdkcentral/wrpkafka"
 	"github.com/stretchr/testify/mock"
 	"github.com/twmb/franz-go/pkg/kgo"
-	"github.com/xmidt-org/wrp-go/v5"
 )
 
 // MockClient is a mock implementation of the Client interface.

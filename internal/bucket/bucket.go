@@ -7,7 +7,7 @@ import (
 	"fmt"
 	"sort"
 
-	"github.com/xmidt-org/wrp-go/v5"
+	"github.com/rdkcentral/wrp-go/v5"
 )
 
 // TODO - make the hash algorithm configurable, but not yet a requirement
