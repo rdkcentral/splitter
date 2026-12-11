@@ -15,7 +15,7 @@ require (
 	github.com/rdkcentral/candlelight v0.4.5
 	github.com/rdkcentral/httpaux v0.4.9
 	github.com/rdkcentral/touchstone v0.1.11
-	github.com/rdkcentral/wrp-go/v5 v5.4.9
+	github.com/rdkcentral/wrp-go/v5 v5.4.10
 	github.com/rdkcentral/wrpkafka v0.1.39
 	github.com/sony/gobreaker/v2 v2.4.0
 	github.com/stretchr/testify v1.12.1
