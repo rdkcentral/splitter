@@ -16,7 +16,7 @@ require (
 	github.com/rdkcentral/httpaux v0.4.9
 	github.com/rdkcentral/touchstone v0.1.12
 	github.com/rdkcentral/wrp-go/v5 v5.4.10
-	github.com/rdkcentral/wrpkafka v0.1.39
+	github.com/rdkcentral/wrpkafka v0.1.40
 	github.com/sony/gobreaker/v2 v2.4.0
 	github.com/stretchr/testify v1.12.1
 	github.com/testcontainers/testcontainers-go v0.45.0
