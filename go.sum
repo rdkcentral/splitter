@@ -151,8 +151,8 @@ github.com/rdkcentral/eventor v1.0.55 h1:RQVwoG1v28xw9vGsKNCSlshscBdkkGvuA6hlq2N
 github.com/rdkcentral/eventor v1.0.55/go.mod h1:KhQoWpaYcjoDxtrcVPuM0o/XwCtSI0+HQ6PxOAYYCOY=
 github.com/rdkcentral/httpaux v0.4.9 h1:bpqqqmzARZtRLEpiB5sybQOmH8AHQMuFILHO8rwPa3k=
 github.com/rdkcentral/httpaux v0.4.9/go.mod h1:2SeqsLeAxKw8BhUEjNo9N/kMuWIcbZRsApznnF0sDgE=
-github.com/rdkcentral/touchstone v0.1.11 h1:oyt6pDrBW5C+92JLWXWkoLYVy8Z1lY2w8BafG92EToY=
-github.com/rdkcentral/touchstone v0.1.11/go.mod h1:tKNAXOqGnu7IzfV9wgstgj2jpcBsScIyySzyfsJ9xw8=
+github.com/rdkcentral/touchstone v0.1.12 h1:4rfDLeeQSw2mNddN1nHkpDdaWa6WD4FqDGw2m5vmscc=
+github.com/rdkcentral/touchstone v0.1.12/go.mod h1:oVDBdBCfK5EPm3FtNE6BN443qeOcKGfsctokMt9dJ8o=
 github.com/rdkcentral/wrp-go/v5 v5.4.10 h1:73UKFVUWZwd/08gmRlSzAf3NQnAWsOoz9b9FEgzzAxw=
 github.com/rdkcentral/wrp-go/v5 v5.4.10/go.mod h1:qxUzZD2aPqnhxmQHl55R+nbogR0F5kJReQnPcGenZpg=
 github.com/rdkcentral/wrphttp v0.4.4 h1:pVO00AMqUwRxWRJrLCqX63Zjww3/VcvuixJd5CLdyIY=
