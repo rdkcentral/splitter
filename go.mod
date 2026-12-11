@@ -11,7 +11,7 @@ require (
 	github.com/goschtalt/yaml-decoder v0.0.1
 	github.com/goschtalt/yaml-encoder v0.0.4
 	github.com/prometheus/client_golang v1.25.0
-	github.com/rdkcentral/arrange v0.5.16
+	github.com/rdkcentral/arrange v0.5.17
 	github.com/rdkcentral/candlelight v0.4.5
 	github.com/rdkcentral/httpaux v0.4.9
 	github.com/rdkcentral/touchstone v0.1.11
