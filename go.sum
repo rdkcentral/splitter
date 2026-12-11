@@ -143,8 +143,8 @@ github.com/prometheus/procfs v0.23.0 h1:ad+S6FTkzwaMgacKLM5h6bNKExS+DMH0YiUwXItH
 github.com/prometheus/procfs v0.23.0/go.mod h1:3AVXO0FqLafyYFU/V/IQRZlC8Rgqz8Dm/x6pKLK+RIk=
 github.com/psanford/memfs v0.0.0-20210214183328-a001468d78ef h1:NKxTG6GVGbfMXc2mIk+KphcH6hagbVXhcFkbTgYleTI=
 github.com/psanford/memfs v0.0.0-20210214183328-a001468d78ef/go.mod h1:tcaRap0jS3eifrEEllL6ZMd9dg8IlDpi2S1oARrQ+NI=
-github.com/rdkcentral/arrange v0.5.16 h1:7uQZRT4THqH9A/SqEMqtSlEzMyGfOU4pWUAYs6MRHLI=
-github.com/rdkcentral/arrange v0.5.16/go.mod h1:zPw98T1avtF+WQ12ynTNotY8u+2xyAoywDD2fW4LZ3E=
+github.com/rdkcentral/arrange v0.5.17 h1:O1jiubcrZJ+geaNAGTB7BsU3Mij5CXrzux9OBc25XUs=
+github.com/rdkcentral/arrange v0.5.17/go.mod h1:fSyAXlX2wjaXlRqQNh0m+OAUp+q0dqMBBgGPl3WO8+Q=
 github.com/rdkcentral/candlelight v0.4.5 h1:Uy5sRBpVGo3gklVweW+759U70wIf9ndxm0t4FdNuNWg=
 github.com/rdkcentral/candlelight v0.4.5/go.mod h1:/hwj+wRN9MHSt5DP08pnTk3eWZ3SePFWwqcLV79Pb/M=
 github.com/rdkcentral/eventor v1.0.55 h1:RQVwoG1v28xw9vGsKNCSlshscBdkkGvuA6hlq2NNZlQ=
