@@ -145,8 +145,8 @@ github.com/psanford/memfs v0.0.0-20210214183328-a001468d78ef h1:NKxTG6GVGbfMXc2m
 github.com/psanford/memfs v0.0.0-20210214183328-a001468d78ef/go.mod h1:tcaRap0jS3eifrEEllL6ZMd9dg8IlDpi2S1oARrQ+NI=
 github.com/rdkcentral/arrange v0.5.17 h1:O1jiubcrZJ+geaNAGTB7BsU3Mij5CXrzux9OBc25XUs=
 github.com/rdkcentral/arrange v0.5.17/go.mod h1:fSyAXlX2wjaXlRqQNh0m+OAUp+q0dqMBBgGPl3WO8+Q=
-github.com/rdkcentral/candlelight v0.4.6 h1:g5a6mOQk9kMkioUVLPSkYC7+7AK4jQzeioH32VIc6sY=
-github.com/rdkcentral/candlelight v0.4.6/go.mod h1:GHqBfkSfuk6WIszHb6M1JAHUXCqB3E6gtUEczQTqqf0=
+github.com/rdkcentral/candlelight v0.4.7 h1:pwERFN28pSv3TsN2bba3QIAd/x/udXFeZPmAUoKwUhQ=
+github.com/rdkcentral/candlelight v0.4.7/go.mod h1:l5q+WQpfjakz3jL1UZtm7pTCTwEdsXXqPgmbnuhUdJ0=
 github.com/rdkcentral/eventor v1.0.55 h1:RQVwoG1v28xw9vGsKNCSlshscBdkkGvuA6hlq2NNZlQ=
 github.com/rdkcentral/eventor v1.0.55/go.mod h1:KhQoWpaYcjoDxtrcVPuM0o/XwCtSI0+HQ6PxOAYYCOY=
 github.com/rdkcentral/httpaux v0.4.9 h1:bpqqqmzARZtRLEpiB5sybQOmH8AHQMuFILHO8rwPa3k=
@@ -155,8 +155,8 @@ github.com/rdkcentral/touchstone v0.1.12 h1:4rfDLeeQSw2mNddN1nHkpDdaWa6WD4FqDGw2
 github.com/rdkcentral/touchstone v0.1.12/go.mod h1:oVDBdBCfK5EPm3FtNE6BN443qeOcKGfsctokMt9dJ8o=
 github.com/rdkcentral/wrp-go/v5 v5.4.10 h1:73UKFVUWZwd/08gmRlSzAf3NQnAWsOoz9b9FEgzzAxw=
 github.com/rdkcentral/wrp-go/v5 v5.4.10/go.mod h1:qxUzZD2aPqnhxmQHl55R+nbogR0F5kJReQnPcGenZpg=
-github.com/rdkcentral/wrphttp v0.4.5 h1:tqngTgNS2e6/kuNHJ1cfxDZ2/CoZi+8AmDNodgXDbTw=
-github.com/rdkcentral/wrphttp v0.4.5/go.mod h1:XKYHzsHp84ngzEe+5AWsUuUeYxd2YVHLwtAcvZrUf9c=
+github.com/rdkcentral/wrphttp v0.4.6 h1:w0GMgBA/hDGZ/tOcfJfhdDONB6wtvz8lH+uyCcP7+JU=
+github.com/rdkcentral/wrphttp v0.4.6/go.mod h1:XKYHzsHp84ngzEe+5AWsUuUeYxd2YVHLwtAcvZrUf9c=
 github.com/rdkcentral/wrpkafka v0.1.40 h1:y3nSozMsbq7NZu/Tc+M6ds2bj8SuSIULSP3Pc7l+WoQ=
 github.com/rdkcentral/wrpkafka v0.1.40/go.mod h1:woYbx9+x24TTi8B9P8sEki8PeS23LMj0vT6c8bFUgEc=
 github.com/shirou/gopsutil/v4 v4.26.6 h1:Mzr/npDtQC/xpeEuQKHZt8Zo9CmPvhTj8nkR8w5TLDs=
