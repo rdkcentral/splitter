@@ -12,7 +12,7 @@ require (
 	github.com/goschtalt/yaml-encoder v0.0.4
 	github.com/prometheus/client_golang v1.25.0
 	github.com/rdkcentral/arrange v0.5.17
-	github.com/rdkcentral/candlelight v0.4.7
+	github.com/rdkcentral/candlelight v0.4.8
 	github.com/rdkcentral/httpaux v0.4.9
 	github.com/rdkcentral/touchstone v0.1.12
 	github.com/rdkcentral/wrp-go/v5 v5.4.10
@@ -75,7 +75,7 @@ require (
 	github.com/prometheus/common v0.74.0 // indirect
 	github.com/prometheus/procfs v0.23.0 // indirect
 	github.com/rdkcentral/eventor v1.0.55 // indirect
-	github.com/rdkcentral/wrphttp v0.4.6 // indirect
+	github.com/rdkcentral/wrphttp v0.4.7 // indirect
 	github.com/shirou/gopsutil/v4 v4.26.6 // indirect
 	github.com/sirupsen/logrus v1.9.4 // indirect
 	github.com/stretchr/objx v0.5.3 // indirect
